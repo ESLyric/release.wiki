@@ -54,7 +54,7 @@ function RGB(r, g, b) {
 }
 
 // 创建控制接口IESLyricControl对象
-var eslCtrl = new ActiveXObjext("ESLyric");
+var eslCtrl = new ActiveXObject("ESLyric");
 // 获取全部ESLyric面板控制对象，整体修改
 var eslPanels = eslCtrl.GetAll();
 // 设置普通文本颜色
