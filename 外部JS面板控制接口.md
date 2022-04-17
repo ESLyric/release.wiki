@@ -45,7 +45,7 @@ Methods:
 
 ### 使用示例
 
-使用脚本接口前需在`foobar2000`高级设置中开启选项，Advanced->Tools->ESLyric: Enable script object
+使用脚本接口前需在`foobar2000`高级设置中开启选项，Advanced->Tools->ESLyric: Enable script object  
 启用后重启`foobar2000`生效
 
 ```
