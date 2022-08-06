@@ -45,8 +45,17 @@ Methods:
 
 ### 使用示例
 
-使用脚本接口前需在`foobar2000`高级设置中开启选项，Advanced->Tools->ESLyric: Enable script object  
-启用后重启`foobar2000`生效
+使用脚本接口前需开启开关<br/><br/>
+方式1：<br/>
+工具->ESLyric->高级选项: `pref.script.expose` 设置为 1<br/>
+<br/>
+方式2: <br/>
+插件同目录创建`enable_script_control`空文件
+或`initial_enable_script_control`，后者在启动一次播放器后删除。
+<br/>
+
+
+设置后重启`foobar2000`生效
 
 ```
 function RGB(r, g, b) {
