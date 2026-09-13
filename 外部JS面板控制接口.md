@@ -19,8 +19,8 @@ Methods:
     void SetBackgroundImageFit(int p); // 设置图片契合方式, 索引从0开始，对应界面上下拉列表配置顺序
     void SetBackgroundImageBlendAlpha(int p); // 设置背景混合程度，小于0时禁用，否则启用并设置为对应值，启用时有效值(1,100]
     void SetBackgroundImageBlurRadius(int p); // 设置背景模糊程度，小于0时禁用，否则启用并设置为对应值
-    void SetVertMargin(int p); // 设置垂直间距
-    void SetHorizMargin(int p); // 设置水平间距
+    void SetVertMargin(int top, int bottom); // 设置垂直间距，bottom省略时仅设置上间距
+    void SetHorizMargin(int left, int right); // 设置水平间距，right省略时仅设置左间距
     void SetLineSpace(int p); // 设置行间距
     void SetSentenceSpace(int p); // 设置句间距
     void SetTitleFormatText(string p); // 设置格式标题文本
